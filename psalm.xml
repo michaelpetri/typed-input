@@ -15,5 +15,6 @@
 
     <issueHandlers>
         <PossiblyUnusedMethod errorLevel="info"/>
+        <UnusedClass errorLevel="info"/>
     </issueHandlers>
 <plugins><pluginClass class="Psl\Psalm\Plugin"/></plugins></psalm>
