@@ -4,6 +4,10 @@
 [![Latest Stable Version](https://poser.pugx.org/michaelpetri/typed-input/v)](//packagist.org/packages/michaelpetri/typed-input)
 [![License](https://poser.pugx.org/michaelpetri/typed-input/license)](//packagist.org/packages/michaelpetri/typed-input)
 
+## Maintainer Wanted
+
+I haven't actively worked with PHP for several years, so I can only provide limited maintenance for this package. If you use `typed-input` and would like to help maintain it (or take over maintainership), feel free to open an issue or reach out — I'd really appreciate it!
+
 ## Installation
 
 ```shell
