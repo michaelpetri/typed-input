@@ -250,6 +250,7 @@ final class ValueTest extends TestCase
 
     /**
      * @psalm-param class-string<\Throwable>|null $expectedException
+     * @psalm-param non-empty-string|null $format
      */
     #[DataProvider('dateTimeProvider')]
     public function testAsDateTimeImmutable(mixed $raw, ?string $expectedException, mixed $expected, ?string $format): void
@@ -350,7 +351,7 @@ final class ValueTest extends TestCase
     /**
      * @psalm-return iterable<array{
      *     0: non-empty-string|null,
-     *     1: int|null,
+     *     1: positive-int|null,
      * }>
      */
     public static function positiveIntegerOrNullProvider(): iterable
@@ -371,6 +372,12 @@ final class ValueTest extends TestCase
         yield from self::positiveIntegerProvider();
     }
 
+    /**
+     * @psalm-return iterable<array{
+     *     0: non-empty-string|null,
+     *     1: non-negative-int|null,
+     * }>
+     */
     public static function naturalIntegerOrNullProvider(): iterable
     {
         yield from self::naturalIntegerProvider();
@@ -500,6 +507,12 @@ final class ValueTest extends TestCase
         yield from self::nullProvider();
     }
 
+    /**
+     * @psalm-return iterable<array{
+     *     0: non-empty-string|null,
+     *     1: float|int|null,
+     * }>
+     */
     public static function numericOrNullProvider(): iterable
     {
         yield from self::numericProvider();
